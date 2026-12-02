@@ -2,9 +2,18 @@ cff-version: 1.2.0
 message: "If you use this software or dataset, please cite it as below."
 title: "IJC Global AI & Justice Innovation Universe"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 version: "1.0.0"
 date-released: "2026-11-26"
 license: "MIT"
 repository-code: "https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe"
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13686570"
+    description: "Kaggle dataset: IJC Global AI & Justice Innovation Universe"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe"
+    description: "GitHub repository"
